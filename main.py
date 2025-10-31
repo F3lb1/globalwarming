@@ -1,7 +1,7 @@
 import telebot
 
 # Замени 'TOKEN' на токен твоего бота
-bot = telebot.TeleBot("7950629445:AAGmOcdy11KmW4Ch6Ger3_EDNl47LcApZgI")
+bot = telebot.TeleBot("")
 
 @bot.message_handler(commands=['start','help'])
 def send_welcome(message):
@@ -13,4 +13,5 @@ def send_welcome(message):
 
 
 # Запускаем бота
+
 bot.polling()
